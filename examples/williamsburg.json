@@ -1,0 +1,748 @@
+{
+  "action": "scan",
+  "place_id": "ChIJQ-hJIuBbwokRRUdquw_5w5U",
+  "business": "L’industrie Pizzeria",
+  "keyword": "pizza",
+  "lat": 40.711635,
+  "lon": -73.957782,
+  "runs": {
+    "N": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.718872,-73.957782,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.718872,-73.957782,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:44:05 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "Vinnie's Pizzeria",
+              "address": "148 Bedford Ave, Brooklyn, NY 11249",
+              "place_id": "ChIJbSt7rF1ZwokRrnJ-xbOu0i4",
+              "latitude": 40.7188807,
+              "longitude": -73.95677549999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Little Italy Pizza - Bedford Ave",
+              "address": "179 Bedford Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJqcqCrzBZwokRglkEYA4Bhic",
+              "latitude": 40.717894099999995,
+              "longitude": -73.9573549
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Oregano",
+              "address": "102 Berry St, Brooklyn, NY 11211",
+              "place_id": "ChIJfYQym11ZwokRDE-S8qYgy7A",
+              "latitude": 40.7190975,
+              "longitude": -73.958703
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Macoletta",
+              "address": "58 N 9th St, Brooklyn, NY 11249",
+              "place_id": "ChIJpcGB7K5ZwokReMcE-Z7qSpM",
+              "latitude": 40.7209907,
+              "longitude": -73.960269
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Joe's Pizza",
+              "address": "216 Bedford Ave, Brooklyn, NY 11249",
+              "place_id": "ChIJ_djiBl5ZwokRCIEFp14qGYw",
+              "latitude": 40.716889599999995,
+              "longitude": -73.958936
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "W": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.711635,-73.967329,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.711635,-73.967329,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:43:50 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "Patrizia's of Williamsburg",
+              "address": "35 Broadway, Brooklyn, NY 11249",
+              "place_id": "ChIJdXV_HdlbwokRHCnVEIndPSY",
+              "latitude": 40.710895099999995,
+              "longitude": -73.96737449999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Stretch Pizza",
+              "address": "320 Kent Ave, Brooklyn, NY 11249",
+              "place_id": "ChIJvYLkMQBZwokRjnsMSRSlyKo",
+              "latitude": 40.7136184,
+              "longitude": -73.9676727
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Motorino Pizza",
+              "address": "139 Broadway, Brooklyn, NY 11211",
+              "place_id": "ChIJq36rHd9bwokRmAcsPPnBWPY",
+              "latitude": 40.710485399999996,
+              "longitude": -73.9635124
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Roebling Pizzeria",
+              "address": "326 Roebling St, Brooklyn, NY 11211",
+              "place_id": "ChIJ4yA4a95bwokRKnQhPQi70pA",
+              "latitude": 40.7086014,
+              "longitude": -73.9612096
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Ace's Pizza",
+              "address": "637 Driggs Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJMTXf1ChZwokR2WKzrREy78s",
+              "latitude": 40.7150648,
+              "longitude": -73.9583744
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "SE": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.704398,-73.948235,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.704398,-73.948235,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:43:40 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "Cozzi Pizza",
+              "address": "584 Broadway #586, Brooklyn, NY 11206",
+              "place_id": "ChIJ7dh5LftbwokRe0liWS5qB4M",
+              "latitude": 40.7037141,
+              "longitude": -73.9475777
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Café 28",
+              "address": "28 Throop Ave, Brooklyn, NY 11206",
+              "place_id": "ChIJAUlBxeRbwokRDF0myTjYtOA",
+              "latitude": 40.7040021,
+              "longitude": -73.9484817
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Lanfranco's Pizza Inn",
+              "address": "198 Union Ave, Brooklyn, NY 11206",
+              "place_id": "ChIJDVVSSAJbwokR1llejwq9bG8",
+              "latitude": 40.706215799999995,
+              "longitude": -73.9501622
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "The Walk Inn",
+              "address": "198 Union Ave, Brooklyn, NY 11206",
+              "place_id": "ChIJgfSGFItbwokRyapm3iSkSsQ",
+              "latitude": 40.706203599999995,
+              "longitude": -73.9500766
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Nino's Pizzeria",
+              "address": "112 Graham Ave, Brooklyn, NY 11206",
+              "place_id": "ChIJ4VWk1G1bwokRqHv-ARHcwAo",
+              "latitude": 40.7050941,
+              "longitude": -73.94261809999999
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "NE": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.718872,-73.948235,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.718872,-73.948235,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:43:20 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "TALEA Beer Co",
+              "address": "87 Richardson St, Brooklyn, NY 11211",
+              "place_id": "ChIJ5TvP21FZwokRLFjbliEhRUc",
+              "latitude": 40.718736299999996,
+              "longitude": -73.9481988
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Fandi Mata",
+              "address": "74 Bayard St, Brooklyn, NY 11222",
+              "place_id": "ChIJqSwWaP5ZwokRuHaHr43H39o",
+              "latitude": 40.7188471,
+              "longitude": -73.94925309999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Mo's General",
+              "address": "620 Lorimer St, Brooklyn, NY 11211",
+              "place_id": "ChIJI3uMzkdZwokR7gEC0gBf4Zg",
+              "latitude": 40.7156088,
+              "longitude": -73.9494481
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "La Locanda",
+              "address": "432 Graham Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJ7dF8q1FZwokRuwrl-PU-Wxw",
+              "latitude": 40.717827,
+              "longitude": -73.94466
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Balera",
+              "address": "442 Graham Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJ6-9kbQBZwokR7RTDKFGG5Zc",
+              "latitude": 40.7182797,
+              "longitude": -73.94464599999999
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "NW": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.718872,-73.967329,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.718872,-73.967329,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:43:06 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "La Nonna Ristorante & Bar - Williamsburg, Brooklyn",
+              "address": "184 Kent Ave, Brooklyn, NY 11249",
+              "place_id": "ChIJ-RvD9UJZwokRKA4cSlC_vtE",
+              "latitude": 40.7185328,
+              "longitude": -73.9638605
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Wonder Williamsburg",
+              "address": "200 Kent Ave, Brooklyn, NY 11249",
+              "place_id": "ChIJ_ctBLABZwokR9AYEWLFotkU",
+              "latitude": 40.717911199999996,
+              "longitude": -73.96448989999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Macoletta",
+              "address": "58 N 9th St, Brooklyn, NY 11249",
+              "place_id": "ChIJpcGB7K5ZwokReMcE-Z7qSpM",
+              "latitude": 40.7209907,
+              "longitude": -73.960269
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Joe's Pizza",
+              "address": "216 Bedford Ave, Brooklyn, NY 11249",
+              "place_id": "ChIJ_djiBl5ZwokRCIEFp14qGYw",
+              "latitude": 40.716889599999995,
+              "longitude": -73.958936
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Oregano",
+              "address": "102 Berry St, Brooklyn, NY 11211",
+              "place_id": "ChIJfYQym11ZwokRDE-S8qYgy7A",
+              "latitude": 40.7190975,
+              "longitude": -73.958703
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "S": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.704398,-73.957782,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.704398,-73.957782,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:42:56 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "Greenfelds",
+              "address": "128 Lee Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJVd57vedbwokR0AaF66iipBQ",
+              "latitude": 40.7038273,
+              "longitude": -73.9581212
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Cheesy Kosher",
+              "address": "314 Marcy Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJM2fSY-ZbwokRnEotkhosINc",
+              "latitude": 40.7039614,
+              "longitude": -73.95491969999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Panini La Cafe",
+              "address": "45 Lee Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJ88I37N1bwokRW7bBHUXDjWI",
+              "latitude": 40.7064235,
+              "longitude": -73.9604557
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Klein's Kosher",
+              "address": "595 Bedford Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJRdCQQt1bwokRcNrSwvXqU0g",
+              "latitude": 40.703671299999996,
+              "longitude": -73.960365
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Café Au Lee",
+              "address": "193 Lee Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJFVypLuZbwokRgBblGogsffk",
+              "latitude": 40.7022286,
+              "longitude": -73.9558775
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "SW": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.704398,-73.967329,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.704398,-73.967329,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:42:38 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "Panini La Cafe",
+              "address": "45 Lee Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJ88I37N1bwokRW7bBHUXDjWI",
+              "latitude": 40.7064235,
+              "longitude": -73.9604557
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Itzu's",
+              "address": "45 Lee Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJG6gy7N1bwokR-KLlbBbni2Y",
+              "latitude": 40.7063839,
+              "longitude": -73.9605065
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Klein's Kosher",
+              "address": "595 Bedford Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJRdCQQt1bwokRcNrSwvXqU0g",
+              "latitude": 40.703671299999996,
+              "longitude": -73.960365
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Imperial Kosher Food Inc",
+              "address": "352 Roebling St, Brooklyn, NY 11211",
+              "place_id": "ChIJ-br2dN5bwokR6c8Og960MkA",
+              "latitude": 40.7077159,
+              "longitude": -73.961362
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Green's",
+              "address": "216 Ross St, Brooklyn, NY 11211",
+              "place_id": "ChIJSUdWRedbwokR1rRLbRIXmmE",
+              "latitude": 40.7066051,
+              "longitude": -73.958733
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "E": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.711635,-73.948235,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.711635,-73.948235,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:42:27 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "Da Francesco Pizza & Cucina",
+              "address": "552 Grand St, Brooklyn, NY 11211",
+              "place_id": "ChIJ15sW6MZZwokR9596bpbcyvU",
+              "latitude": 40.7109357,
+              "longitude": -73.94945969999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Blinky's",
+              "address": "609 Grand St, Brooklyn, NY 11211",
+              "place_id": "ChIJtxAEdHpZwokRh5_jOETnK8Q",
+              "latitude": 40.711470899999995,
+              "longitude": -73.9478073
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Sal's Pizzeria",
+              "address": "544 Lorimer St, Brooklyn, NY 11211",
+              "place_id": "ChIJTR_HyllZwokREeVr3ppNQhk",
+              "latitude": 40.713140599999996,
+              "longitude": -73.94911379999999
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Pecoraro Latteria",
+              "address": "636 Metropolitan Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJC7j0PGBZwokRqFuHqRIWIrU",
+              "latitude": 40.7140261,
+              "longitude": -73.9478532
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Rome to Brooklyn, Pizza & Panzerotti",
+              "address": "755 Grand St, Brooklyn, NY 11211",
+              "place_id": "ChIJ8-f2p7FZwokRO3JrT-cLuHo",
+              "latitude": 40.711920899999996,
+              "longitude": -73.9429078
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    },
+    "Shop": {
+      "status": "COMPLETED",
+      "provider": "dataforseo",
+      "endpoint": "/serp/google-maps",
+      "providerResponse": {
+        "httpStatus": 200
+      },
+      "input": {
+        "body": {
+          "keyword": "pizza",
+          "location_coordinate": "40.711635,-73.957782,1000",
+          "language_code": "en",
+          "depth": 5,
+          "search_this_area": true
+        }
+      },
+      "cost": {
+        "value": 0.002,
+        "currency": "USD"
+      },
+      "output": [
+        {
+          "keyword": "pizza",
+          "check_url": "https://google.com/maps/search/pizza/@40.711635,-73.957782,17z?hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-12-11 20:42:06 +00:00",
+          "items_count": 5,
+          "items": [
+            {
+              "type": "maps_search",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "title": "L'industrie Pizzeria",
+              "address": "254 S 2nd St, Brooklyn, NY 11211",
+              "place_id": "ChIJQ-hJIuBbwokRRUdquw_5w5U",
+              "latitude": 40.711605299999995,
+              "longitude": -73.9578691
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "title": "Leo",
+              "address": "123 Havemeyer St, Brooklyn, NY 11211",
+              "place_id": "ChIJwW2hRvJZwokR2SJYVjP97v8",
+              "latitude": 40.7125596,
+              "longitude": -73.9567886
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "title": "Pizzeria the Pantheon Bar",
+              "address": "276 Grand St, Brooklyn, NY 11211",
+              "place_id": "ChIJSWVbLgBZwokR_1l6cGzVDpA",
+              "latitude": 40.713024399999995,
+              "longitude": -73.9580526
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "title": "Ace's Pizza",
+              "address": "637 Driggs Ave, Brooklyn, NY 11211",
+              "place_id": "ChIJMTXf1ChZwokR2WKzrREy78s",
+              "latitude": 40.7150648,
+              "longitude": -73.9583744
+            },
+            {
+              "type": "maps_search",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "title": "Zeff's",
+              "address": "312 S 3rd St #8, Brooklyn, NY 11211",
+              "place_id": "ChIJcQbsmeFbwokRgBV75pYPK58",
+              "latitude": 40.7095473,
+              "longitude": -73.95493789999999
+            }
+          ],
+          "type": "maps"
+        }
+      ]
+    }
+  }
+}
